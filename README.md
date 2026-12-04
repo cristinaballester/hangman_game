@@ -1,30 +1,30 @@
 # Hangman Game 🎄
 
-A beginner-friendly Hangman game built in Python as a bootcamp mini-project. The game runs in a Jupyter Notebook and uses a Christmas theme: try to guess the secret word one letter at a time.
+A Python Hangman game presented in a Jupyter Notebook. The secret words are English words related to Christmas.
 
 ## How to play
 
-- The game randomly chooses a word from a list of Christmas-related words.
-- Guess one letter at a time. The word is shown as hidden spaces, and correct guesses reveal every occurrence of that letter.
-- You start with 6 lives. Each incorrect guess uses one life and adds a part to the hangman drawing.
-- You cannot enter a number, a multi-character answer, or a letter you have already tried.
-- Guess the whole word before you run out of lives to win.
+- The game selects a word at random from a list of 10 words.
+- Guess one letter at a time. Correct guesses reveal every matching position in the word.
+- You begin with 6 lives. An incorrect guess uses one life and updates the text drawing of the hangman.
+- The game rejects input that is not one alphabetic character and rejects letters already guessed.
+- You win by revealing all the letters before your lives run out. If you lose, the game displays the secret word.
 
 ## Run the game
 
-1. Download or clone this repository.
-2. Open `hangman_miniproject.ipynb` in Jupyter Notebook, JupyterLab, or another notebook environment with a Python kernel.
-3. Run the notebook cells from top to bottom.
-4. Run the final game cell and enter your guesses when prompted.
+1. Open `hangman_miniproject.ipynb` in Jupyter Notebook, JupyterLab, or another notebook environment with a Python kernel.
+2. Use Python 3.12 or newer. The notebook contains an f-string syntax that requires Python 3.12 or newer.
+3. Run the cells that import `random`, define the word list, and define the game functions, in order.
+4. Skip the example/test cells that call game functions. Some print a hangman stage; others prompt for guesses or start a round. After the function definitions, run one cell that calls `demo_hangman()` to play.
 
-The notebook uses Python's built-in `random` module. You will need Python and a Jupyter notebook environment to run it.
+The notebook uses Python's built-in `random` module and does not import third-party Python packages.
 
 ## Project files
 
-- `hangman_miniproject.ipynb` — the Python code, game functions, and example runs.
+- `hangman_miniproject.ipynb` — the game code and interactive example runs.
 - `hangman_presentation.pdf` — the project presentation.
-- `README.md` — project overview and instructions.
+- `README.md` — this overview and the instructions above.
 
-## What I practised
+## Python concepts in the project
 
-This project was an opportunity to practise Python functions, lists, sets, loops, conditionals, input validation, and tracking the state of a game.
+The notebook uses functions, a list of possible words, a set of tried letters, loops, conditionals, input validation, and a dictionary to keep track of the game state.
